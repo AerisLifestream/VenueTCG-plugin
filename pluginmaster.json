@@ -3,7 +3,7 @@
     "Author": "Aeris Lifestream",
     "Name": "Venue TCG",
     "InternalName": "VenueTCG",
-    "AssemblyVersion": "0.5.2.0",
+    "AssemblyVersion": "0.5.3.0",
     "Punchline": "Collect trading cards from your favourite venues.",
     "Description": "Trading card game for FFXIV venues: each venue has its own card extensions. Buy boosters with gil from a venue's authorized vendors, open them, and complete your collection.",
     "ApplicableVersion": "any",
@@ -12,7 +12,7 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796826485,
+    "LastUpdate": 1796861189,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/AerisLifestream/VenueTCG-plugin/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/AerisLifestream/VenueTCG-plugin/main/latest.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/AerisLifestream/VenueTCG-plugin/main/latest.zip"

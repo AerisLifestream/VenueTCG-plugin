@@ -2,6 +2,8 @@
 
 A Dalamud plugin for FINAL FANTASY XIV: a trading card game for venues. Each venue releases its own card extensions; get boosters at venues, open them and complete your collection.
 
+No plugin? Play in your browser, on PC or phone, with the same account: https://venuetcg.vercel.app/play
+
 ## Installation
 
 1. In game, type `/xlsettings` and open the **Experimental** tab.
@@ -15,5 +17,5 @@ A Dalamud plugin for FINAL FANTASY XIV: a trading card game for venues. Each ven
 ## Getting started
 
 1. Type `/tcg` and open the **Account** tab.
-2. Click **Start linking**, paste the code into your Lodestone profile, then click **Verify**.
+2. Click **Log in with Discord**, then verify your character: click **Get my code**, paste the code into your Lodestone profile and click **Verify**.
 3. Get boosters at a venue, then open them in the **Boosters** tab.

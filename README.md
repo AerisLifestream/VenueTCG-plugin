@@ -2,7 +2,7 @@
 
 A Dalamud plugin for FINAL FANTASY XIV: a trading card game for venues. Each venue releases its own card extensions; get boosters at venues, open them and complete your collection.
 
-No plugin? Play in your browser, on PC or phone, with the same account: https://venuetcg.vercel.app/play
+No plugin? Play in your browser, on PC or phone, with the same account: https://venuetcg.venuetcg-relay.workers.dev/play
 
 ## Installation
 
